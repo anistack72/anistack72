@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "account": "anistack72",
-  "day": "2026-11-28",
-  "observed_at": "2026-11-28T16:22:55.818142+00:00",
+  "day": "2026-11-29",
+  "observed_at": "2026-11-29T16:30:00.190390+00:00",
   "status": "complete",
   "metrics": {
     "followers": 2,
@@ -898,6 +898,29 @@
       "approval": "required_for_external_interaction"
     },
     {
+      "login": "amrbashir",
+      "sources": [
+        "tauri-apps/tauri"
+      ],
+      "contributions": 592,
+      "id": "48618675",
+      "score": 65,
+      "matching_interests": [
+        "rust",
+        "typescript"
+      ],
+      "recent_public_repo_activity": true,
+      "bot_signal": "no_explicit_signal",
+      "quality_assessment": "heuristic; no identity or intent inference",
+      "already_following": false,
+      "audience_followers": 536,
+      "follow_back_probability": null,
+      "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
+      "url": "https://github.com/amrbashir",
+      "action": "review_collaboration",
+      "approval": "required_for_external_interaction"
+    },
+    {
       "login": "hi-ogawa",
       "sources": [
         "vitest-dev/vitest"
@@ -917,28 +940,6 @@
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/hi-ogawa",
-      "action": "review_collaboration",
-      "approval": "required_for_external_interaction"
-    },
-    {
-      "login": "amrbashir",
-      "sources": [
-        "tauri-apps/tauri"
-      ],
-      "contributions": 592,
-      "id": "48618675",
-      "score": 45,
-      "matching_interests": [
-        "rust"
-      ],
-      "recent_public_repo_activity": true,
-      "bot_signal": "no_explicit_signal",
-      "quality_assessment": "heuristic; no identity or intent inference",
-      "already_following": false,
-      "audience_followers": 536,
-      "follow_back_probability": null,
-      "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
-      "url": "https://github.com/amrbashir",
       "action": "review_collaboration",
       "approval": "required_for_external_interaction"
     },
@@ -989,7 +990,7 @@
       "sources": [
         "ollama/ollama"
       ],
-      "contributions": 230,
+      "contributions": 231,
       "id": "75239",
       "score": 25,
       "matching_interests": [],
@@ -997,7 +998,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 202,
+      "audience_followers": 200,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/pdevine",
@@ -1037,7 +1038,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 2903,
+      "audience_followers": 2904,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/jmorganca",
@@ -1118,6 +1119,17 @@
     },
     {
       "operation": "follow_recommendation",
+      "target": "https://github.com/amrbashir",
+      "reason": [
+        "rust",
+        "typescript"
+      ],
+      "approval": "pending",
+      "execute": false,
+      "id": "b189d558c8d1fac6a253"
+    },
+    {
+      "operation": "follow_recommendation",
       "target": "https://github.com/hi-ogawa",
       "reason": [
         "javascript",
@@ -1126,16 +1138,6 @@
       "approval": "pending",
       "execute": false,
       "id": "9052fd0a951221bd7e16"
-    },
-    {
-      "operation": "follow_recommendation",
-      "target": "https://github.com/amrbashir",
-      "reason": [
-        "rust"
-      ],
-      "approval": "pending",
-      "execute": false,
-      "id": "b33f43b0fb446e96f820"
     },
     {
       "operation": "follow_recommendation",
@@ -1320,7 +1322,7 @@
           "selector": "img.achievement-badge-sidebar"
         },
         "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-        "checked_at": "2026-11-28T16:22:55.479466+00:00"
+        "checked_at": "2026-11-29T16:29:59.673495+00:00"
       }
     },
     "Starstruck": {
@@ -1370,7 +1372,7 @@
     },
     "contribution_window": {
       "startedAt": "2025-11-23T00:00:00Z",
-      "endedAt": "2026-11-28T23:59:59Z",
+      "endedAt": "2026-11-29T23:59:59Z",
       "totalPullRequestContributions": 8,
       "totalPullRequestReviewContributions": 0,
       "totalIssueContributions": 0
@@ -1397,10 +1399,23 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-11-27",
-      "to": "2026-11-28"
+      "from": "2026-11-28",
+      "to": "2026-11-29"
     },
-    "weekly_observed_interval": null,
+    "weekly_observed_interval": {
+      "followers_net": 1,
+      "repository_stars_net": {
+        "anistack72/ai-runtime-doctor": 0,
+        "anistack72/anistack72": 0,
+        "anistack72/asset-budget": 0,
+        "anistack72/engineering-playbook": 0,
+        "anistack72/mac-release-gate": 0,
+        "anistack72/security-report-kit": 0,
+        "anistack72/web-audit-workbench": 0
+      },
+      "from": "2026-11-22",
+      "to": "2026-11-29"
+    },
     "campaign_observed_interval": {
       "followers_net": 1,
       "repository_stars_net": {
@@ -1413,10 +1428,10 @@
         "anistack72/web-audit-workbench": 0
       },
       "from": "2026-11-22",
-      "to": "2026-11-28"
+      "to": "2026-11-29"
     },
     "campaign_baseline_note": "First actual stored observation; no data backfilled before deployment.",
-    "weekly_status": "insufficient_history",
+    "weekly_status": "available",
     "attribution": "unknown: GitHub does not expose which campaign caused a star or follow",
     "conversion_rate": null,
     "conversion_reason": "No measured unique visitor denominator or campaign attribution."
@@ -1432,7 +1447,7 @@
   "profile_verification": {
     "status": "visible_badges_observed",
     "url": "https://github.com/anistack72",
-    "checked_at": "2026-11-28T16:22:55.479466+00:00",
+    "checked_at": "2026-11-29T16:29:59.673495+00:00",
     "badges": [
       {
         "name": "Pull Shark",
@@ -1500,7 +1515,7 @@
               "selector": "img.achievement-badge-sidebar"
             },
             "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-            "checked_at": "2026-11-28T16:22:55.479466+00:00"
+            "checked_at": "2026-11-29T16:29:59.673495+00:00"
           }
         },
         "blocked_transition": null
