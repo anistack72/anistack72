@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "account": "anistack72",
-  "day": "2026-12-03",
-  "observed_at": "2026-12-03T09:24:08.016407+00:00",
+  "day": "2026-12-04",
+  "observed_at": "2026-12-04T16:22:48.772937+00:00",
   "status": "complete",
   "metrics": {
     "followers": 1,
@@ -855,7 +855,7 @@
       "sources": [
         "tauri-apps/tauri"
       ],
-      "contributions": 305,
+      "contributions": 307,
       "id": "68118705",
       "score": 65,
       "matching_interests": [
@@ -901,7 +901,7 @@
       "sources": [
         "tauri-apps/tauri"
       ],
-      "contributions": 592,
+      "contributions": 594,
       "id": "48618675",
       "score": 65,
       "matching_interests": [
@@ -912,7 +912,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 534,
+      "audience_followers": 535,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/amrbashir",
@@ -935,7 +935,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 485,
+      "audience_followers": 486,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/hi-ogawa",
@@ -947,7 +947,7 @@
       "sources": [
         "vitest-dev/vitest"
       ],
-      "contributions": 2111,
+      "contributions": 2118,
       "id": "16173870",
       "score": 45,
       "matching_interests": [
@@ -969,7 +969,7 @@
       "sources": [
         "ollama/ollama"
       ],
-      "contributions": 1086,
+      "contributions": 1089,
       "id": "4033016",
       "score": 25,
       "matching_interests": [],
@@ -977,7 +977,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 394,
+      "audience_followers": 395,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/dhiltgen",
@@ -989,7 +989,7 @@
       "sources": [
         "ollama/ollama"
       ],
-      "contributions": 231,
+      "contributions": 233,
       "id": "75239",
       "score": 25,
       "matching_interests": [],
@@ -1321,7 +1321,7 @@
           "selector": "img.achievement-badge-sidebar"
         },
         "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-        "checked_at": "2026-12-03T09:24:07.429031+00:00"
+        "checked_at": "2026-12-04T16:22:48.164472+00:00"
       }
     },
     "Starstruck": {
@@ -1371,7 +1371,7 @@
     },
     "contribution_window": {
       "startedAt": "2025-11-30T00:00:00Z",
-      "endedAt": "2026-12-03T23:59:59Z",
+      "endedAt": "2026-12-04T23:59:59Z",
       "totalPullRequestContributions": 8,
       "totalPullRequestReviewContributions": 0,
       "totalIssueContributions": 0
@@ -1398,8 +1398,8 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-12-02",
-      "to": "2026-12-03"
+      "from": "2026-12-03",
+      "to": "2026-12-04"
     },
     "weekly_observed_interval": {
       "followers_net": -1,
@@ -1412,8 +1412,8 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-11-26",
-      "to": "2026-12-03"
+      "from": "2026-11-27",
+      "to": "2026-12-04"
     },
     "campaign_observed_interval": {
       "followers_net": 0,
@@ -1427,7 +1427,7 @@
         "anistack72/web-audit-workbench": 0
       },
       "from": "2026-11-22",
-      "to": "2026-12-03"
+      "to": "2026-12-04"
     },
     "campaign_baseline_note": "First actual stored observation; no data backfilled before deployment.",
     "weekly_status": "available",
@@ -1446,7 +1446,7 @@
   "profile_verification": {
     "status": "visible_badges_observed",
     "url": "https://github.com/anistack72",
-    "checked_at": "2026-12-03T09:24:07.429031+00:00",
+    "checked_at": "2026-12-04T16:22:48.164472+00:00",
     "badges": [
       {
         "name": "Pull Shark",
@@ -1514,7 +1514,7 @@
               "selector": "img.achievement-badge-sidebar"
             },
             "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-            "checked_at": "2026-12-03T09:24:07.429031+00:00"
+            "checked_at": "2026-12-04T16:22:48.164472+00:00"
           }
         },
         "blocked_transition": null
