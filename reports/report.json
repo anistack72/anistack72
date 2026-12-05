@@ -1,22 +1,25 @@
 {
   "schema_version": 1,
   "account": "anistack72",
-  "day": "2026-12-04",
-  "observed_at": "2026-12-04T16:22:48.772937+00:00",
+  "day": "2026-12-05",
+  "observed_at": "2026-12-05T16:32:54.874294+00:00",
   "status": "complete",
   "metrics": {
-    "followers": 1,
+    "followers": 2,
     "following": 4,
     "stars_received_owned_active_public": 0
   },
   "relationships": {
     "baseline": false,
-    "new_followers": [],
+    "new_followers": [
+      "huanchain"
+    ],
     "lost_followers": [],
     "you_followed": [],
     "you_unfollowed": [],
     "mutual": [],
     "followers_only": [
+      "huanchain",
       "engrshuvodas"
     ],
     "following_only": [
@@ -843,7 +846,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 597,
+      "audience_followers": 599,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/BruceMacD",
@@ -889,7 +892,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 378,
+      "audience_followers": 379,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/ParthSareen",
@@ -957,7 +960,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 754,
+      "audience_followers": 753,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/sheremet-va",
@@ -969,7 +972,7 @@
       "sources": [
         "ollama/ollama"
       ],
-      "contributions": 1089,
+      "contributions": 1092,
       "id": "4033016",
       "score": 25,
       "matching_interests": [],
@@ -977,7 +980,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 395,
+      "audience_followers": 396,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/dhiltgen",
@@ -1017,7 +1020,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 119,
+      "audience_followers": 120,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/jessegross",
@@ -1037,7 +1040,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 2907,
+      "audience_followers": 2910,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/jmorganca",
@@ -1321,7 +1324,7 @@
           "selector": "img.achievement-badge-sidebar"
         },
         "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-        "checked_at": "2026-12-04T16:22:48.164472+00:00"
+        "checked_at": "2026-12-05T16:32:54.506640+00:00"
       }
     },
     "Starstruck": {
@@ -1371,7 +1374,7 @@
     },
     "contribution_window": {
       "startedAt": "2025-11-30T00:00:00Z",
-      "endedAt": "2026-12-04T23:59:59Z",
+      "endedAt": "2026-12-05T23:59:59Z",
       "totalPullRequestContributions": 8,
       "totalPullRequestReviewContributions": 0,
       "totalIssueContributions": 0
@@ -1388,7 +1391,7 @@
   },
   "analytics": {
     "daily_observed_interval": {
-      "followers_net": 0,
+      "followers_net": 1,
       "repository_stars_net": {
         "anistack72/ai-runtime-doctor": 0,
         "anistack72/anistack72": 0,
@@ -1398,11 +1401,11 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-12-03",
-      "to": "2026-12-04"
+      "from": "2026-12-04",
+      "to": "2026-12-05"
     },
     "weekly_observed_interval": {
-      "followers_net": -1,
+      "followers_net": 0,
       "repository_stars_net": {
         "anistack72/ai-runtime-doctor": 0,
         "anistack72/anistack72": 0,
@@ -1412,11 +1415,11 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-11-27",
-      "to": "2026-12-04"
+      "from": "2026-11-28",
+      "to": "2026-12-05"
     },
     "campaign_observed_interval": {
-      "followers_net": 0,
+      "followers_net": 1,
       "repository_stars_net": {
         "anistack72/ai-runtime-doctor": 0,
         "anistack72/anistack72": 0,
@@ -1427,7 +1430,7 @@
         "anistack72/web-audit-workbench": 0
       },
       "from": "2026-11-22",
-      "to": "2026-12-04"
+      "to": "2026-12-05"
     },
     "campaign_baseline_note": "First actual stored observation; no data backfilled before deployment.",
     "weekly_status": "available",
@@ -1446,7 +1449,7 @@
   "profile_verification": {
     "status": "visible_badges_observed",
     "url": "https://github.com/anistack72",
-    "checked_at": "2026-12-04T16:22:48.164472+00:00",
+    "checked_at": "2026-12-05T16:32:54.506640+00:00",
     "badges": [
       {
         "name": "Pull Shark",
@@ -1514,7 +1517,7 @@
               "selector": "img.achievement-badge-sidebar"
             },
             "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-            "checked_at": "2026-12-04T16:22:48.164472+00:00"
+            "checked_at": "2026-12-05T16:32:54.506640+00:00"
           }
         },
         "blocked_transition": null
