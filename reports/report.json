@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "account": "anistack72",
-  "day": "2026-12-08",
-  "observed_at": "2026-12-08T19:44:43.038368+00:00",
+  "day": "2026-12-09",
+  "observed_at": "2026-12-09T22:44:29.655792+00:00",
   "status": "complete",
   "metrics": {
     "followers": 2,
@@ -806,29 +806,6 @@
       "approval": "required_for_external_interaction"
     },
     {
-      "login": "AriPerkkio",
-      "sources": [
-        "vitest-dev/vitest"
-      ],
-      "contributions": 406,
-      "id": "14806298",
-      "score": 65,
-      "matching_interests": [
-        "javascript",
-        "typescript"
-      ],
-      "recent_public_repo_activity": true,
-      "bot_signal": "no_explicit_signal",
-      "quality_assessment": "heuristic; no identity or intent inference",
-      "already_following": false,
-      "audience_followers": 259,
-      "follow_back_probability": null,
-      "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
-      "url": "https://github.com/AriPerkkio",
-      "action": "review_collaboration",
-      "approval": "required_for_external_interaction"
-    },
-    {
       "login": "BruceMacD",
       "sources": [
         "ollama/ollama"
@@ -925,7 +902,7 @@
       "sources": [
         "vitest-dev/vitest"
       ],
-      "contributions": 609,
+      "contributions": 611,
       "id": "4232207",
       "score": 65,
       "matching_interests": [
@@ -944,11 +921,33 @@
       "approval": "required_for_external_interaction"
     },
     {
+      "login": "AriPerkkio",
+      "sources": [
+        "vitest-dev/vitest"
+      ],
+      "contributions": 408,
+      "id": "14806298",
+      "score": 45,
+      "matching_interests": [
+        "typescript"
+      ],
+      "recent_public_repo_activity": true,
+      "bot_signal": "no_explicit_signal",
+      "quality_assessment": "heuristic; no identity or intent inference",
+      "already_following": false,
+      "audience_followers": 259,
+      "follow_back_probability": null,
+      "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
+      "url": "https://github.com/AriPerkkio",
+      "action": "review_collaboration",
+      "approval": "required_for_external_interaction"
+    },
+    {
       "login": "sheremet-va",
       "sources": [
         "vitest-dev/vitest"
       ],
-      "contributions": 2123,
+      "contributions": 2127,
       "id": "16173870",
       "score": 45,
       "matching_interests": [
@@ -970,7 +969,7 @@
       "sources": [
         "ollama/ollama"
       ],
-      "contributions": 1095,
+      "contributions": 1101,
       "id": "4033016",
       "score": 25,
       "matching_interests": [],
@@ -1038,7 +1037,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 2912,
+      "audience_followers": 2914,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/jmorganca",
@@ -1072,17 +1071,6 @@
       "approval": "pending",
       "execute": false,
       "id": "671573b667d43049469e"
-    },
-    {
-      "operation": "follow_recommendation",
-      "target": "https://github.com/AriPerkkio",
-      "reason": [
-        "javascript",
-        "typescript"
-      ],
-      "approval": "pending",
-      "execute": false,
-      "id": "d9cdf3f2b6f228b4d67c"
     },
     {
       "operation": "follow_recommendation",
@@ -1138,6 +1126,16 @@
       "approval": "pending",
       "execute": false,
       "id": "9052fd0a951221bd7e16"
+    },
+    {
+      "operation": "follow_recommendation",
+      "target": "https://github.com/AriPerkkio",
+      "reason": [
+        "typescript"
+      ],
+      "approval": "pending",
+      "execute": false,
+      "id": "cd4b1c5e57270c8934ee"
     },
     {
       "operation": "follow_recommendation",
@@ -1322,7 +1320,7 @@
           "selector": "img.achievement-badge-sidebar"
         },
         "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-        "checked_at": "2026-12-08T19:44:42.431289+00:00"
+        "checked_at": "2026-12-09T22:44:29.223072+00:00"
       }
     },
     "Starstruck": {
@@ -1372,7 +1370,7 @@
     },
     "contribution_window": {
       "startedAt": "2025-12-07T00:00:00Z",
-      "endedAt": "2026-12-08T23:59:59Z",
+      "endedAt": "2026-12-09T23:59:59Z",
       "totalPullRequestContributions": 8,
       "totalPullRequestReviewContributions": 0,
       "totalIssueContributions": 0
@@ -1399,11 +1397,11 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-12-07",
-      "to": "2026-12-08"
+      "from": "2026-12-08",
+      "to": "2026-12-09"
     },
     "weekly_observed_interval": {
-      "followers_net": 0,
+      "followers_net": 1,
       "repository_stars_net": {
         "anistack72/ai-runtime-doctor": 0,
         "anistack72/anistack72": 0,
@@ -1413,8 +1411,8 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-11-30",
-      "to": "2026-12-08"
+      "from": "2026-12-02",
+      "to": "2026-12-09"
     },
     "campaign_observed_interval": {
       "followers_net": 1,
@@ -1428,7 +1426,7 @@
         "anistack72/web-audit-workbench": 0
       },
       "from": "2026-11-22",
-      "to": "2026-12-08"
+      "to": "2026-12-09"
     },
     "campaign_baseline_note": "First actual stored observation; no data backfilled before deployment.",
     "weekly_status": "available",
@@ -1447,7 +1445,7 @@
   "profile_verification": {
     "status": "visible_badges_observed",
     "url": "https://github.com/anistack72",
-    "checked_at": "2026-12-08T19:44:42.431289+00:00",
+    "checked_at": "2026-12-09T22:44:29.223072+00:00",
     "badges": [
       {
         "name": "Pull Shark",
@@ -1515,7 +1513,7 @@
               "selector": "img.achievement-badge-sidebar"
             },
             "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-            "checked_at": "2026-12-08T19:44:42.431289+00:00"
+            "checked_at": "2026-12-09T22:44:29.223072+00:00"
           }
         },
         "blocked_transition": null
