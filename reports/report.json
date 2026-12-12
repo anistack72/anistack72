@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "account": "anistack72",
-  "day": "2026-12-11",
-  "observed_at": "2026-12-11T00:36:06.748043+00:00",
+  "day": "2026-12-12",
+  "observed_at": "2026-12-12T00:47:59.558899+00:00",
   "status": "complete",
   "metrics": {
     "followers": 2,
@@ -821,33 +821,10 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 600,
+      "audience_followers": 601,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/BruceMacD",
-      "action": "review_collaboration",
-      "approval": "required_for_external_interaction"
-    },
-    {
-      "login": "Legend-Master",
-      "sources": [
-        "tauri-apps/tauri"
-      ],
-      "contributions": 308,
-      "id": "68118705",
-      "score": 65,
-      "matching_interests": [
-        "rust",
-        "typescript"
-      ],
-      "recent_public_repo_activity": true,
-      "bot_signal": "no_explicit_signal",
-      "quality_assessment": "heuristic; no identity or intent inference",
-      "already_following": false,
-      "audience_followers": 67,
-      "follow_back_probability": null,
-      "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
-      "url": "https://github.com/Legend-Master",
       "action": "review_collaboration",
       "approval": "required_for_external_interaction"
     },
@@ -902,7 +879,7 @@
       "sources": [
         "vitest-dev/vitest"
       ],
-      "contributions": 611,
+      "contributions": 612,
       "id": "4232207",
       "score": 65,
       "matching_interests": [
@@ -935,7 +912,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 260,
+      "audience_followers": 259,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/AriPerkkio",
@@ -947,7 +924,7 @@
       "sources": [
         "vitest-dev/vitest"
       ],
-      "contributions": 2132,
+      "contributions": 2135,
       "id": "16173870",
       "score": 45,
       "matching_interests": [
@@ -957,10 +934,32 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 755,
+      "audience_followers": 754,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/sheremet-va",
+      "action": "review_collaboration",
+      "approval": "required_for_external_interaction"
+    },
+    {
+      "login": "Legend-Master",
+      "sources": [
+        "tauri-apps/tauri"
+      ],
+      "contributions": 308,
+      "id": "68118705",
+      "score": 30,
+      "matching_interests": [
+        "rust"
+      ],
+      "recent_public_repo_activity": false,
+      "bot_signal": "no_explicit_signal",
+      "quality_assessment": "heuristic; no identity or intent inference",
+      "already_following": false,
+      "audience_followers": 67,
+      "follow_back_probability": null,
+      "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
+      "url": "https://github.com/Legend-Master",
       "action": "review_collaboration",
       "approval": "required_for_external_interaction"
     },
@@ -969,7 +968,7 @@
       "sources": [
         "ollama/ollama"
       ],
-      "contributions": 1106,
+      "contributions": 1107,
       "id": "4033016",
       "score": 25,
       "matching_interests": [],
@@ -1037,7 +1036,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 2913,
+      "audience_followers": 2912,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/jmorganca",
@@ -1082,17 +1081,6 @@
       "approval": "pending",
       "execute": false,
       "id": "3fb312f696d46761f98a"
-    },
-    {
-      "operation": "follow_recommendation",
-      "target": "https://github.com/Legend-Master",
-      "reason": [
-        "rust",
-        "typescript"
-      ],
-      "approval": "pending",
-      "execute": false,
-      "id": "5630ae8dfb886cc9c306"
     },
     {
       "operation": "follow_recommendation",
@@ -1146,6 +1134,16 @@
       "approval": "pending",
       "execute": false,
       "id": "ec1afdcd65f89b728eac"
+    },
+    {
+      "operation": "follow_recommendation",
+      "target": "https://github.com/Legend-Master",
+      "reason": [
+        "rust"
+      ],
+      "approval": "pending",
+      "execute": false,
+      "id": "5f90c7e5b555ed815637"
     },
     {
       "operation": "release_announcement_draft",
@@ -1320,7 +1318,7 @@
           "selector": "img.achievement-badge-sidebar"
         },
         "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-        "checked_at": "2026-12-11T00:36:06.338784+00:00"
+        "checked_at": "2026-12-12T00:47:59.160110+00:00"
       }
     },
     "Starstruck": {
@@ -1370,7 +1368,7 @@
     },
     "contribution_window": {
       "startedAt": "2025-12-07T00:00:00Z",
-      "endedAt": "2026-12-11T23:59:59Z",
+      "endedAt": "2026-12-12T23:59:59Z",
       "totalPullRequestContributions": 8,
       "totalPullRequestReviewContributions": 0,
       "totalIssueContributions": 0
@@ -1397,11 +1395,11 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-12-09",
-      "to": "2026-12-11"
+      "from": "2026-12-11",
+      "to": "2026-12-12"
     },
     "weekly_observed_interval": {
-      "followers_net": 1,
+      "followers_net": 0,
       "repository_stars_net": {
         "anistack72/ai-runtime-doctor": 0,
         "anistack72/anistack72": 0,
@@ -1411,8 +1409,8 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-12-04",
-      "to": "2026-12-11"
+      "from": "2026-12-05",
+      "to": "2026-12-12"
     },
     "campaign_observed_interval": {
       "followers_net": 1,
@@ -1426,7 +1424,7 @@
         "anistack72/web-audit-workbench": 0
       },
       "from": "2026-11-22",
-      "to": "2026-12-11"
+      "to": "2026-12-12"
     },
     "campaign_baseline_note": "First actual stored observation; no data backfilled before deployment.",
     "weekly_status": "available",
@@ -1445,7 +1443,7 @@
   "profile_verification": {
     "status": "visible_badges_observed",
     "url": "https://github.com/anistack72",
-    "checked_at": "2026-12-11T00:36:06.338784+00:00",
+    "checked_at": "2026-12-12T00:47:59.160110+00:00",
     "badges": [
       {
         "name": "Pull Shark",
@@ -1513,7 +1511,7 @@
               "selector": "img.achievement-badge-sidebar"
             },
             "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-            "checked_at": "2026-12-11T00:36:06.338784+00:00"
+            "checked_at": "2026-12-12T00:47:59.160110+00:00"
           }
         },
         "blocked_transition": null
