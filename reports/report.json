@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "account": "anistack72",
-  "day": "2026-12-13",
-  "observed_at": "2026-12-13T23:05:10.379641+00:00",
+  "day": "2026-12-15",
+  "observed_at": "2026-12-15T04:01:09.467061+00:00",
   "status": "complete",
   "metrics": {
     "followers": 2,
@@ -810,7 +810,7 @@
       "sources": [
         "vitest-dev/vitest"
       ],
-      "contributions": 408,
+      "contributions": 409,
       "id": "14806298",
       "score": 65,
       "matching_interests": [
@@ -821,7 +821,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 258,
+      "audience_followers": 257,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/AriPerkkio",
@@ -844,7 +844,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 601,
+      "audience_followers": 600,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/BruceMacD",
@@ -925,7 +925,7 @@
       "sources": [
         "vitest-dev/vitest"
       ],
-      "contributions": 2137,
+      "contributions": 2138,
       "id": "16173870",
       "score": 45,
       "matching_interests": [
@@ -935,7 +935,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 754,
+      "audience_followers": 753,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/sheremet-va",
@@ -969,7 +969,7 @@
       "sources": [
         "ollama/ollama"
       ],
-      "contributions": 1108,
+      "contributions": 1113,
       "id": "4033016",
       "score": 25,
       "matching_interests": [],
@@ -977,7 +977,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 399,
+      "audience_followers": 400,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/dhiltgen",
@@ -997,7 +997,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 200,
+      "audience_followers": 202,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/pdevine",
@@ -1037,7 +1037,7 @@
       "bot_signal": "no_explicit_signal",
       "quality_assessment": "heuristic; no identity or intent inference",
       "already_following": false,
-      "audience_followers": 2913,
+      "audience_followers": 2914,
       "follow_back_probability": null,
       "audience_note": "Observed audience only; no reciprocity or causal growth prediction.",
       "url": "https://github.com/jmorganca",
@@ -1320,7 +1320,7 @@
           "selector": "img.achievement-badge-sidebar"
         },
         "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-        "checked_at": "2026-12-13T23:05:09.781243+00:00"
+        "checked_at": "2026-12-15T04:01:09.042512+00:00"
       }
     },
     "Starstruck": {
@@ -1369,8 +1369,8 @@
       "eligibility": "community-documented; GitHub controls current availability and awards"
     },
     "contribution_window": {
-      "startedAt": "2025-12-07T00:00:00Z",
-      "endedAt": "2026-12-13T23:59:59Z",
+      "startedAt": "2025-12-14T00:00:00Z",
+      "endedAt": "2026-12-15T23:59:59Z",
       "totalPullRequestContributions": 8,
       "totalPullRequestReviewContributions": 0,
       "totalIssueContributions": 0
@@ -1397,8 +1397,8 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-12-12",
-      "to": "2026-12-13"
+      "from": "2026-12-13",
+      "to": "2026-12-15"
     },
     "weekly_observed_interval": {
       "followers_net": 0,
@@ -1411,8 +1411,8 @@
         "anistack72/security-report-kit": 0,
         "anistack72/web-audit-workbench": 0
       },
-      "from": "2026-12-06",
-      "to": "2026-12-13"
+      "from": "2026-12-08",
+      "to": "2026-12-15"
     },
     "campaign_observed_interval": {
       "followers_net": 1,
@@ -1426,7 +1426,7 @@
         "anistack72/web-audit-workbench": 0
       },
       "from": "2026-11-22",
-      "to": "2026-12-13"
+      "to": "2026-12-15"
     },
     "campaign_baseline_note": "First actual stored observation; no data backfilled before deployment.",
     "weekly_status": "available",
@@ -1445,7 +1445,7 @@
   "profile_verification": {
     "status": "visible_badges_observed",
     "url": "https://github.com/anistack72",
-    "checked_at": "2026-12-13T23:05:09.781243+00:00",
+    "checked_at": "2026-12-15T04:01:09.042512+00:00",
     "badges": [
       {
         "name": "Pull Shark",
@@ -1513,7 +1513,7 @@
               "selector": "img.achievement-badge-sidebar"
             },
             "authority": "Badge actually rendered on GitHub public profile; tier not inferred.",
-            "checked_at": "2026-12-13T23:05:09.781243+00:00"
+            "checked_at": "2026-12-15T04:01:09.042512+00:00"
           }
         },
         "blocked_transition": null
