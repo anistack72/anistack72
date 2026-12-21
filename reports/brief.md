@@ -1,4 +1,4 @@
-# Growth intelligence — 2026-12-20
+# Final campaign report — 2026-12-21
 
 Observed public data; no campaign or badge award attribution.
 
@@ -14,7 +14,7 @@ Observed public data; no campaign or badge award attribution.
 
 ## Useful next work
 
-Observed campaign interval: 2026-11-22 to 2026-12-20.
+Observed campaign interval: 2026-11-22 to 2026-12-21.
 Net follower change: 1. Genuine identity and causal attribution are unverified.
 
 - anistack72/mac-release-gate: Add only accurate technical topics from the implementation.
